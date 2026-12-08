@@ -1,8 +1,8 @@
 {
   "channel": "beta",
-  "version": "v0.63.36",
-  "url": "https://raw.githubusercontent.com/Momozawayuki/DYSM-installer/main/DYSM-installer_v0.63.36.exe",
-  "sha256": "b9bf18a782f97b432e39acd8f64e7f334bf6db8fb5eb257483cd85eb46b83f9e",
+  "version": "v0.63.37",
+  "url": "https://raw.githubusercontent.com/Momozawayuki/DYSM-installer/main/DYSM-installer_v0.63.37.exe",
+  "sha256": "7a4367dbae8d8f5b0ed02042550ecc3db0c0f0aa9deae01b64dd0aa240597333",
   "size": 1088512,
-  "notes": "· 安装包改双源：检查更新顺序改为 GitHub 优先 → Gitee 兜底 → GitHub Releases\n· 下载新版失败会自动换另一个源重试一次，sha256 校验不变\n· 主程序本体无改动，版本号 +1 只为让新安装包可被识别"
+  "notes": "· 首页「更新日志」「版本解读」标题前加彩色竖标签（蓝 / 橙，照安卓首页卡片风格）\n· 只动标题装饰，标题文字、按钮与功能逻辑不变\n· 安装包继续双源：GitHub 优先 → Gitee 兜底"
 }
