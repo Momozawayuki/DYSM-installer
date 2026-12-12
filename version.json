@@ -1,8 +1,8 @@
 {
     "channel":  "beta",
-    "version":  "v0.63.47",
-    "url":  "https://raw.githubusercontent.com/Momozawayuki/DYSM-installer/main/DYSM-installer_v0.63.47.exe",
-    "sha256":  "cc2d862079f72870b8dac4b2d1bdf057a049aad44582bb8430c0bf7f659c64d0",
-    "size":  1114112,
-    "notes":  "· 更新说明改成按版本分块：一次跨好几版升级（比如 v0.63.40 → 当前），弹窗会把跨过去的每一版改动按版本从新到旧一起列出来，不再只显示当前这一版\n· 条目超过一屏时自动变成可滚区域（右侧细滑块 + 滚轮），弹窗不再撑到屏幕外\n· 设置页「深色模式」那一行撤掉，换肤只留标题条最左边那颗圆钮，避免两处各切各的"
+    "version":  "v0.63.58",
+    "url":  "https://raw.githubusercontent.com/Momozawayuki/DYSM-installer/main/DYSM-installer_v0.63.58.exe",
+    "sha256":  "2e276b692bb9fc6d1215f521c441f90ea77da366d7e8f6cca64d3833b8ededee",
+    "size":  1117184,
+    "notes":  "· 侧栏「帮」挪到所有侧栏项最下面 —— 顺序变成 首 / 榜 / 查 / 核 / 收 / 导 / 审 / 键 / 帮，点它照旧进功能帮助页\n· 换肤胶囊的滑块改由波纹同一帧带动，不再停在半路；波纹窗改成主窗附属窗，只铺在主窗上方"
 }
