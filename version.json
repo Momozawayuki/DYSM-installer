@@ -1,8 +1,8 @@
 {
   "channel": "stable",
-  "version": "v0.64.0",
-  "url": "https://raw.githubusercontent.com/Momozawayuki/DYSM-installer/main/DYSM-installer_v0.64.0.exe",
-  "sha256": "e26f93b09b11ff9ed050d335e2f2c94a711622b7d227412c0fd73d8b0956cf42",
-  "size": 1150464,
-  "notes": "二级定版 v0.64.0：汇总 v0.63.0 以来全部改动，界面与 v0.63.59 一致\n· 新增「收」收藏页：星标改枪码，跨启动保留\n· 新增「导」页导入自己的改枪码（docx / txt）\n· 新增主题胶囊开关 + 波纹换肤\n· 首页对齐安卓：竖标签、档位说明、社群与投稿链接卡\n· 检查更新改双源：GitHub 优先、Gitee 兜底"
+  "version": "v0.64.11",
+  "url": "https://raw.githubusercontent.com/Momozawayuki/DYSM-installer/main/DYSM-installer_v0.64.11.exe",
+  "sha256": "9dfc66f0493e0452e802a0348e004d67a6af3db600f0673b1fc99c5f100703be",
+  "size": 1210368,
+  "notes": "侧边栏「网」地球和「键」键盘按 lucide 官方几何一比一复刻：地球=圆+两段大弧透镜+赤道，键盘=圆角框+上4下3错位键点+空格条；两颗均改 4 倍超采样再缩到 20px，不再发灰。"
 }
