@@ -1,8 +1,8 @@
 {
   "channel": "stable",
-  "version": "v0.64.11",
-  "url": "https://raw.githubusercontent.com/Momozawayuki/DYSM-installer/main/DYSM-installer_v0.64.11.exe",
-  "sha256": "9dfc66f0493e0452e802a0348e004d67a6af3db600f0673b1fc99c5f100703be",
-  "size": 1210368,
-  "notes": "侧边栏「网」地球和「键」键盘按 lucide 官方几何一比一复刻：地球=圆+两段大弧透镜+赤道，键盘=圆角框+上4下3错位键点+空格条；两颗均改 4 倍超采样再缩到 20px，不再发灰。"
+  "version": "v0.64.13",
+  "url": "https://raw.githubusercontent.com/Momozawayuki/DYSM-installer/main/DYSM-installer_v0.64.13.exe",
+  "sha256": "eb66a6920cc8dff167b2a1e93e6e3a9c5ac26edf087944145ec20e36487b0653",
+  "size": 1210880,
+  "notes": "键鼠检测页「屏蔽 Win 键」开关和右上角圆形问号对齐成一条水平线：开关中心线与问号圆心同高（浅色深色两套一致），三段落不再一高一低。"
 }
